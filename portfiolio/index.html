@@ -1,0 +1,241 @@
+<!doctype html>
+
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Haritha M — Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0b0f12; --card:#0f1720; --muted:#9aa5b1; --accent:#7dd3fc; --glass: rgba(255,255,255,0.03);
+      --glass-2: rgba(255,255,255,0.02);
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;background:linear-gradient(180deg,#040608 0%, #071017 100%);color:#e6eef6}
+    a{color:var(--accent);text-decoration:none}
+    .container{max-width:980px;margin:40px auto;padding:28px}
+    header{display:flex;align-items:center;justify-content:space-between}
+    .brand{display:flex;gap:14px;align-items:center}
+    .avatar{width:68px;height:68px;border-radius:14px;background:linear-gradient(90deg,#15313a,#071226);display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--accent);font-size:20px}
+    h1{margin:0;font-size:26px}
+    p.lead{color:var(--muted);margin:6px 0 0}
+    nav{display:flex;gap:14px}
+    .nav-link{padding:8px 12px;border-radius:8px;background:transparent;color:var(--muted)}
+    .hero{margin-top:28px;display:grid;grid-template-columns:1fr 320px;gap:24px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:12px;padding:18px;box-shadow:0 6px 20px rgba(2,6,23,0.6)}
+    .about h2{margin-top:0}
+    .skills{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+    .skill{background:var(--glass);padding:6px 10px;border-radius:999px;font-size:13px;color:var(--muted)}
+    .right-card{position:sticky;top:28px}
+    .projects{margin-top:22px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+    .project{padding:14px;border-radius:10px;background:var(--card);transition:transform .18s ease,box-shadow .18s ease;border:1px solid rgba(255,255,255,0.02)}
+    .project:hover{transform:translateY(-6px);box-shadow:0 10px 30px rgba(0,0,0,0.6)}
+    .project h3{margin:0 0 6px}
+    .meta{font-size:13px;color:var(--muted)}
+    footer{margin-top:36px;text-align:center;color:var(--muted);font-size:13px}
+    .contact-list{display:flex;flex-direction:column;gap:8px;margin-top:10px}
+    .btn{display:inline-block;padding:8px 12px;border-radius:8px;background:linear-gradient(90deg,#0ea5a4, #60a5fa);color:#04111a;font-weight:600}
+    /* mobile */
+    @media (max-width:820px){.hero{grid-template-columns:1fr}.right-card{position:static}}
+    /* simple animations */
+    .fade-up{opacity:0;transform:translateY(8px);animation:fadeUp .6s forwards}
+    @keyframes fadeUp{to{opacity:1;transform:none}}
+    /* contact form */
+    form{display:flex;flex-direction:column;gap:10px}
+    input,textarea{background:var(--glass-2);border:1px solid rgba(255,255,255,0.03);padding:10px;border-radius:8px;color:inherit}
+    .socials{display:flex;gap:12px;margin-top:6px}
+    .small{font-size:13px;color:var(--muted)}
+    /* modal */
+    .modal{position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:rgba(2,6,23,0.6)}
+    .modal.open{display:flex}
+    .modal-card{width:90%;max-width:760px;background:linear-gradient(180deg,#071018,#08121a);padding:18px;border-radius:12px}
+    .close{float:right;cursor:pointer;color:var(--muted)}
+    .tech-list{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="avatar">HM</div>
+        <div>
+          <h1>Haritha M</h1>
+          <div class="small">Aspiring Web Developer • B.Tech IT (2022-2026)</div>
+        </div>
+      </div>
+      <nav>
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#projects">Projects</a>
+        <a class="nav-link" href="#internship">Internship</a>
+        <a class="nav-link" href="#contact">Contact</a>
+      </nav>
+    </header><main>
+  <section class="hero">
+    <div class="card about fade-up" id="about">
+      <h2>About Me</h2>
+      <p class="lead">Motivated and detail-oriented pre-final year B.Tech Information Technology student with a strong foundation in software development and web technologies. Proficient in Python and SQL, with hands-on experience in academic and full-stack projects. Eager to contribute to dynamic development teams and grow within the tech industry.</p>
+
+      <h3 style="margin-top:16px">Skills</h3>
+      <div class="skills">
+        <span class="skill">Python</span>
+        <span class="skill">HTML</span>
+        <span class="skill">CSS</span>
+        <span class="skill">JavaScript</span>
+        <!-- <span class="skill">Node.js</span>
+        <span class="skill">Express</span>
+        <span class="skill">MongoDB</span>
+        <span class="skill">Git</span> -->
+        <span class="skill">Figma</span>
+        <span class="skill">Canva</span>
+        <!-- <span class="skill">Chart.js</span> -->
+      </div>
+
+      <h3 style="margin-top:16px">Area of Interest</h3>
+      <div class="small">OOPS • DBMS</div>
+
+      <h3 style="margin-top:16px">Certifications</h3>
+      <div class="small">Great Learning Academy — Python for Beginners<br/>Web Development Inplant Training — CodeBind Technologies</div>
+    </div>
+
+    <aside class="right-card">
+      <div class="card fade-up">
+        <h3>Contact</h3>
+        <div class="contact-list">
+          <div class="small">📧 mharitha2401@gmail.com</div>
+          <div class="small">📞 7200114824</div>
+          <div class="small">📍 Periyar Street, RGN Colony, Redhills</div>
+          <div class="socials">
+            <a class="btn" href="https://www.linkedin.com/in/haritha-mani-baa9aa277" target="_blank">LinkedIn</a>
+            <a class="btn" href="https://github.com/haritha2401" target="_blank">GitHub</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card fade-up" style="margin-top:14px">
+        <h3>Education</h3>
+        <div class="small">B.Tech Information Technology (2022 - 2026) — Velammal Institute of Technology<br/>CGPA: 8.72 (upto 6th sem)</div>
+      </div>
+    </aside>
+  </section>
+
+  <section id="projects" class="projects">
+    <div class="project card fade-up">
+      <h3>Unified Assessment Platform</h3>
+      <div class="meta">Full Stack project — React (frontend), Node.js, Express, MongoDB (internship project)</div>
+      <p style="margin-top:8px">Built as part of internship at OneYes Infotech Solutions. Supports test creation, automated evaluation, and result management with REST APIs.</p>
+      <!-- <div style="margin-top:10px"><button class="btn" onclick="openModal('ua')">View Details</button></div> -->
+    </div>
+
+    <div class="project card fade-up">
+      <h3>Expense Tracker App</h3>
+      <div class="meta">JavaScript • Chart.js • HTML • CSS</div>
+      <p style="margin-top:8px">Dynamic budgeting app with real-time expense tracking and a live updating line chart using Chart.js.</p>
+      <!-- <div style="margin-top:10px"><button class="btn" onclick="openModal('et')">View Details</button></div> -->
+    </div>
+
+    <div class="project card fade-up">
+      <h3>Career Guidance Web App</h3>
+      <div class="meta">Node.js • Express • MongoDB • HTML/CSS/JS</div>
+      <p style="margin-top:8px">A recommendation system for students after 12th grade. Takes inputs (stream, cutoff, interests) and provides course & college suggestions.</p>
+      <!-- <div style="margin-top:10px"><button class="btn" onclick="openModal('cg')">View Details</button></div> -->
+    </div>
+  </section>
+
+  <section id="internship" style="margin-top:18px">
+    <div class="card fade-up">
+      <h2>Internship</h2>
+      <h3>Full Stack Developer Intern — OneYes Infotech Solutions</h3>
+      <div class="small">Aug 2025 — Sep 2025</div>
+      <ul style="margin-top:10px">
+        <li>Built the Unified Assessment Platform using React.js (frontend), Node.js with Express (backend) and MongoDB.</li>
+        <li>Developed and integrated REST APIs for test creation, evaluation and result management.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact" style="margin-top:20px">
+    <div class="card fade-up">
+      <h2>Contact Me</h2>
+      <p class="small">Interested in collaborating or offering internships? Send a message — or use the links to reach me directly.</p>
+      <form id="contactForm" onsubmit="sendMail(event)">
+        <input id="name" placeholder="Your name" required />
+        <input id="email" placeholder="Your email" type="email" required />
+        <textarea id="message" rows="4" placeholder="Message" required></textarea>
+        <div style="display:flex;gap:10px;align-items:center">
+          <button class="btn" type="submit">Send</button>
+          <div class="small">Or email: <a href="mailto:mharitha2401@gmail.com">mharitha2401@gmail.com</a></div>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    © Haritha M • Built with HTML, CSS & JavaScript • Designed using Figma & Canva
+  </footer>
+</main>
+
+  </div>  <!-- Modal -->  <div id="modal" class="modal" onclick="closeModal(event)">
+    <div class="modal-card" role="dialog" aria-modal="true" onclick="event.stopPropagation()">
+      <div class="close" onclick="closeModal(event)">&times;</div>
+      <div id="modalContent"></div>
+    </div>
+  </div>  <script>
+    // Smooth scroll for nav links
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click',e=>{
+        e.preventDefault();
+        const t=document.querySelector(a.getAttribute('href'));
+        if(t) t.scrollIntoView({behavior:'smooth',block:'start'});
+      })
+    })
+
+    // Modal content for projects
+    const projects = {
+      ua: {
+        title:'Unified Assessment Platform',
+        body:`<p><strong>Overview:</strong> Internship project — a unified platform for creating, delivering and evaluating assessments. Supports multiple question types, automated scoring and result dashboards.</p>
+        <p><strong>Tech:</strong> React (frontend during internship) • Node.js • Express • MongoDB • REST APIs</p>
+        <p><strong>My contributions:</strong> Designed frontend components, connected REST endpoints, implemented result management flows, and tested APIs.</p>`
+      },
+      et: {
+        title:'Expense Tracker App',
+        body:`<p><strong>Overview:</strong> A client-side budgeting tool that lets users add expenses and visualizes totals over time.</p>
+        <p><strong>Tech:</strong> JavaScript • Chart.js • HTML • CSS</p>
+        <p><strong>Highlights:</strong> Real-time updates to the chart when the user adds or removes expenses, localStorage persistence.</p>`
+      },
+      cg: {
+        title:'Career Guidance Web App',
+        body:`<p><strong>Overview:</strong> Recommender for post-12th students. Takes user input (stream, cutoff, interests) and returns tailored course & college suggestions.</p>
+        <p><strong>Tech:</strong> Node.js • Express • MongoDB • HTML/CSS/JS</p>
+        <p><strong>Highlights:</strong> Dynamic frontend display, backend matching logic and database storage for colleges and courses.</p>`
+      }
+    }
+
+    function openModal(id){
+      const m = document.getElementById('modal');
+      const container = document.getElementById('modalContent');
+      container.innerHTML = `<h2>${projects[id].title}</h2>`+projects[id].body+`<div style=\"margin-top:12px;\"><a class=\"btn\" href=\"#\">View Repo / Demo</a></div>`;
+      m.classList.add('open');
+    }
+    function closeModal(e){
+      if(e) e.stopPropagation();
+      document.getElementById('modal').classList.remove('open');
+    }
+
+    // Contact form - open default mail client
+    function sendMail(e){
+      e.preventDefault();
+      const name = document.getElementById('name').value;
+      const email = document.getElementById('email').value;
+      const message = document.getElementById('message').value;
+      const subject = encodeURIComponent('Portfolio Inquiry from '+name);
+      const body = encodeURIComponent('Name: '+name+"\nEmail: "+email+"\n\n"+message);
+      window.location.href = `mailto:mharitha2401@gmail.com?subject=${subject}&body=${body}`;
+    }
+
+    // small intro animation
+    document.querySelectorAll('.fade-up').forEach((el,i)=>{el.style.animationDelay=(i*80)+'ms'});
+  </script></body>
+</html>
